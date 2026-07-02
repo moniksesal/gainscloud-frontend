@@ -18,3 +18,51 @@
 
   --radio: 22px;
 }
+
+/* ====== TYPOGRAPHY SYSTEM ====== */
+h1, h2, h3, h4 {
+  color: var(--texto-blanco);
+  letter-spacing: -0.02em;
+}
+
+p {
+  color: var(--texto-gris);
+  line-height: 1.6;
+}
+
+/* ====== SPACING SYSTEM ====== */
+:root {
+  --space-xs: 6px;
+  --space-sm: 10px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+}
+
+/* ====== BUTTON BASE ====== */
+button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0px);
+}
+
+/* ====== INPUT BASE ====== */
+input {
+  font-family: inherit;
+}
+
+/* ====== CARDS BASE ====== */
+.card {
+  background: var(--bg-tarjetas);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra-relieve);
+}
